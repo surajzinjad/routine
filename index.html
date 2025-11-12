@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pune Family Routine - Healthy & Flexible</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 20px 10px;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2, h3 {
+            color: #007bff; /* Primary color */
+            text-align: center;
+        }
+        h1 {
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .overview-table, .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+        .overview-table th, .overview-table td,
+        .schedule-table th, .schedule-table td {
+            padding: 12px 15px;
+            border: 1px solid #e0e0e0;
+            text-align: left;
+        }
+        .schedule-table th {
+            background-color: #e9f7ff; /* Light blue background for headers */
+            font-weight: 600;
+            color: #0056b3;
+            width: 15%; /* Keep Time column narrow */
+        }
+        .schedule-table td:nth-child(1) {
+            font-weight: 700;
+            background-color: #f8f8f8;
+            color: #333;
+        }
+        /* Highlight focus areas */
+        .focus-time {
+            font-weight: 600;
+            color: #28a745; /* Green for focus */
+        }
+        .play-time {
+            font-weight: 600;
+            color: #ffc107; /* Yellow/Orange for play */
+        }
+        .routine-note {
+            font-style: italic;
+            color: #6c757d;
+        }
+        /* Responsive Table */
+        @media screen and (max-width: 768px) {
+            .schedule-table, .overview-table {
+                font-size: 14px;
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+            .schedule-table tr, .overview-table tr {
+                display: table-row;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>👨‍👩‍👦 Pune Family Routine</h1>
+    <h2>Healthy & Flexible Schedule</h2>
+
+    <h3>Family Roles & Goals</h3>
+    <table class="overview-table">
+        <thead>
+            <tr>
+                <th>Member</th>
+                <th>Role</th>
+                <th>Key Goal</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Dad</td>
+                <td>Platform Engineer (Flexible WFH)</td>
+                <td>Maximize presence in morning/evening; protect Deep Work blocks.</td>
+            </tr>
+            <tr>
+                <td>Mom</td>
+                <td>Stay-at-Home Parent (SAHM)</td>
+                <td>Secure daily blocks for self-care, personal pursuits, and focus.</td>
+            </tr>
+            <tr>
+                <td>Son</td>
+                <td>5 Years, 1 Month</td>
+                <td>Consistent routine, healthy sleep, daily active play, strong connection with both parents.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>📅 Daily Schedule Breakdown</h3>
+    <table class="schedule-table">
+        <thead>
+            <tr>
+                <th>Time</th>
+                <th>5-Year-Old (Son)</th>
+                <th>Mom (SAHM)</th>
+                <th>Dad (Platform Engineer)</th>
+                <th>Family Focus & Goal</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><th colspan="5" style="background-color: #cce5ff; color: #004085;">☀️ Morning Rhythm: Collaborative Connection (7:00 AM – 9:00 AM)</th></tr>
+            <tr>
+                <td>6:30 AM</td>
+                <td>Still sleeping.</td>
+                <td><span class="focus-time">Wake Up & Self-Care.</span> Quiet time, hot drink.</td>
+                <td><span class="focus-time">Wake Up & Fitness.</span> Quick home workout or silent prep.</td>
+                <td>Parental Well-being. Individual time for a calm start.</td>
+            </tr>
+            <tr>
+                <td>7:00 AM</td>
+                <td>Wake Up & Hygiene.</td>
+                <td>Start son's routine. Prepare breakfast.</td>
+                <td>Help son get dressed and prepare the school bag.</td>
+                <td><span class="focus-time">Shared Responsibility.</span> Collaborative childcare.</td>
+            </tr>
+            <tr>
+                <td>7:30 AM</td>
+                <td><span class="focus-time">Family Breakfast.</span></td>
+                <td>Eat with family.</td>
+                <td>Eat with family. **No screens.**</td>
+                <td>Protected Family Time. The family eats together.</td>
+            </tr>
+            <tr>
+                <td>8:30 AM</td>
+                <td>School Departure.</td>
+                <td>Clear kitchen, quick tidy-up.</td>
+                <td><span class="play-time">School Drop-off.</span> (or walk to the bus stop).</td>
+                <td>High-Value Connection. Final morning hug/talk.</td>
+            </tr>
+            <tr>
+                <td>9:00 AM</td>
+                <td>School/Kindergarten.</td>
+                <td><span class="focus-time">SAHM Focus Block 1.</span> Deep chore, hobby, or personal study.</td>
+                <td><span class="focus-time">Work Block 1 (Meetings).</span> Handle 9:30–11:00 AM meetings/sync-ups.</td>
+                <td>Focus Time. Uninterrupted time for high-value tasks.</td>
+            </tr>
+
+            <tr><th colspan="5" style="background-color: #d4edda; color: #155724;">⏸️ Midday Bridge: Lunch & Play (12:30 PM – 4:30 PM)</th></tr>
+            <tr>
+                <td>11:00 AM</td>
+                <td>School continues.</td>
+                <td>SAHM continues Focus Block.</td>
+                <td><span class="focus-time">Work Block 2 (Deep Work).</span> Coding, IaC, high-concentration tasks.</td>
+                <td>Dad maximizes work before the son returns.</td>
+            </tr>
+            <tr>
+                <td>12:30 PM</td>
+                <td>Arrive Home & Lunch.</td>
+                <td>Lunch prep. Eat with family.</td>
+                <td><span class="play-time">Full Unplug Lunch.</span> Step away from the desk to eat with the family.</td>
+                <td>Emotional Availability. Family reconnects after school.</td>
+            </tr>
+            <tr>
+                <td>1:30 PM</td>
+                <td>Quiet Rest/Downtime. (Book/Nap)</td>
+                <td><span class="focus-time">SAHM Recharge/Focus Block 2.</span> Nap, read, or uninterrupted task.</td>
+                <td>Work Block 3 (Low Focus). Documentation, email catch-up, PR reviews.</td>
+                <td>Quiet Hour. Low-interruption time for everyone.</td>
+            </tr>
+            <tr>
+                <td>3:30 PM</td>
+                <td>Snack & Light Learning.</td>
+                <td>Begin Dinner Prep. (Simple tasks).</td>
+                <td>Work continues.</td>
+                <td>Gradual transition to evening.</td>
+            </tr>
+            <tr>
+                <td>4:30 PM</td>
+                <td><span class="play-time">Outdoor/Active Play.</span></td>
+                <td>Active Supervision. Go to the park/play area with the son.</td>
+                <td><span class="play-time">Work Shift Ends (Hard Stop).</span> **Dedicated Playtime.**</td>
+                <td>Health & Movement. Dad leads high-energy play.</td>
+            </tr>
+
+            <tr><th colspan="5" style="background-color: #fff3cd; color: #856404;">🌙 Evening Anchor: Dad-Led Fun & Calm Wind-Down (4:30 PM – 9:30 PM)</th></tr>
+            <tr>
+                <td>6:00 PM</td>
+                <td>Indoor Play/Hobby.</td>
+                <td><span class="focus-time">Focused Dinner Prep.</span></td>
+                <td>Supervise indoor play or assist Mom with dinner prep/chores.</td>
+                <td>Shared household responsibility.</td>
+            </tr>
+            <tr>
+                <td>7:30 PM</td>
+                <td>Family Dinner.</td>
+                <td>Eat with family.</td>
+                <td>Eat with family.</td>
+                <td>Final Connection. Recap the day together.</td>
+            </tr>
+            <tr>
+                <td>8:15 PM</td>
+                <td>Bedtime Routine. (Bath, PJs, brush).</td>
+                <td><span class="play-time">Bedtime Stories/Cuddles.</span> (Mom's primary role).</td>
+                <td>Assist with Routine. (e.g., bath time, or final tuck-in chat).</td>
+                <td>Consistent Sleep Signal. Both parents involved.</td>
+            </tr>
+            <tr>
+                <td>9:00 PM</td>
+                <td>Lights Out & Sleep.</td>
+                <td><span class="focus-time">Adult Decompression.</span></td>
+                <td>Optional Work/Personal Project. (e.g., Learning new tech).</td>
+                <td>Adult Time. Relaxation or productive non-urgent tasks.</td>
+            </tr>
+            <tr>
+                <td>11:00 PM</td>
+                <td>Still sleeping.</td>
+                <td>Sleep.</td>
+                <td>Sleep.</td>
+                <td>Essential Recovery.</td>
+            </tr>
+        </tbody>
+    </table>
+    <p class="routine-note">**Remember:** The Dad's work blocks are flexible. Adjust the start/end times as needed, but always protect the 7:30 AM–9:00 AM and 4:30 PM–8:15 PM family windows.</p>
+</div>
+
+</body>
+</html>
